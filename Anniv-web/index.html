@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Anniversary ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Music -->
+    <audio id="bgMusic" loop>
+        <source src="Assets/music-test.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Opening Screen -->
+    <div id="opening-screen">
+
+        <h1 class="opening-title">
+            Hey Sasan ❤️
+        </h1>
+
+        <p class="opening-text">
+            Before we start...
+        </p>
+
+        <button id="musicBtn">
+            🎵 Turn On The Music
+        </button>
+
+    </div>
+
+    <!-- Floating Hearts -->
+    <div id="hearts-container"></div>
+
+    <!-- Main Content -->
+    <div class="container hidden">
+
+        <h1>Happy 1st Anniversary</h1>
+
+        <h2>Ray & Sasan</h2>
+
+        <!-- Gallery -->
+        <div class="gallery">
+
+            <div class="polaroid rotate-left">
+                <img src="Assets/photo1.png" alt="Memory 1">
+            </div>
+
+            <div class="polaroid">
+                <img src="Assets/photo2.png" alt="Memory 2">
+            </div>
+
+            <div class="polaroid rotate-right">
+                <img src="Assets/photo3.png" alt="Memory 3">
+            </div>
+
+        </div>
+
+        <!-- Love Letter -->
+        <section class="letter-section">
+
+            <h3>💌 A Letter For You</h3>
+
+            <div class="letter-box">
+                <p id="letter"></p>
+            </div>
+
+        </section>
+
+        <!-- Countdown -->
+        <section class="countdown-section">
+
+            <h3>⏳ Our Journey Together</h3>
+
+            <div class="countdown-box">
+
+                <div class="time-card">
+                    <span id="days">0</span>
+                    <p>Days</p>
+                </div>
+
+                <div class="time-card">
+                    <span id="hours">0</span>
+                    <p>Hours</p>
+                </div>
+
+                <div class="time-card">
+                    <span id="minutes">0</span>
+                    <p>Minutes</p>
+                </div>
+
+                <div class="time-card">
+                    <span id="seconds">0</span>
+                    <p>Seconds</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Question -->
+        <section class="question-section">
+
+            <h3>💬 One More Question...</h3>
+
+            <div class="question-box">
+
+                <p>
+                    Apa kamu interested buat
+                    do some activities pas anniversary nanti?
+                </p>
+
+                <div class="buttons">
+
+                    <button id="yesBtn">
+                        YES ❤️
+                    </button>
+
+                    <button id="noBtn">
+                        NO 🙄
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Activities -->
+        <section id="activities-section" class="hidden">
+
+            <h3>🎉 Anniversary Activities</h3>
+
+            <div class="activities-container">
+
+                <div class="activity-card">
+                    🍽️ Romantic Dinner
+                </div>
+
+                <div class="activity-card">
+                    🎬 Movie Date
+                </div>
+
+                <div class="activity-card">
+                    📸 Photobooth Session
+                </div>
+
+                <div class="activity-card">
+                    🎁 Gift Exchange
+                </div>
+
+                <div class="activity-card">
+                    🌃 Night Walk
+                </div>
+
+                <div class="activity-card">
+                    ☕ Coffee Date
+                </div>
+
+            </div>
+
+            <button id="whatsappBtn">
+                I'm Interested ❤️
+            </button>
+
+        </section>
+
+        <section class="final-message">
+            <h3>💌 One Last Thing...</h3>
+            <p>
+                Thank you for being part of my life.
+            </p>
+            <p>
+                Thank you for every laugh, every story,
+                and every little moment we've shared together.
+            </p>
+            <p>
+                No matter what happens,
+                I'm grateful that I got to experience all of it with you.
+            </p>
+            <p class="signature">
+                Happy 1st Anniversary ❤️
+                <br>
+                — Ray
+            </p>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
